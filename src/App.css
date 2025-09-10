@@ -1,0 +1,12 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container{
+    max-width: 1220px;
+    margin: 0 auto;
+}
+.caa{
+    background: linear-gradient(113.49deg, #984D38 -30.3%, #181E41 58.12%);
+}
